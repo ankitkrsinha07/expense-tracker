@@ -143,7 +143,7 @@ Frontend runs on: `http://localhost:5173`
 
 ## 📸 Screenshots
 
-![Expense Tracker Dashboard](image.png)
+![Expense Tracker Dashboard](https://raw.githubusercontent.com/ankitkrsinha07/expense-tracker/main/image.png)
 
 ## 👤 Author
 
